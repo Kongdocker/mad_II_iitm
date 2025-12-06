@@ -155,7 +155,7 @@ mamba search r-gtools --channel conda-forge
 Alternatively, `mamba repoquery` may provide more information:
 
 ```
-# algorithm
+# mad_II_iitm
 mamba repoquery search r-gtools --channel conda-forge
 
 # List packages depending on `r-gtools`:
